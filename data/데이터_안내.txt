@@ -1,0 +1,4 @@
+이 폴더에는 model.py 실행 시 Concrete Compressive Strength 데이터셋이 다운로드됩니다.
+공식 출처: UCI Machine Learning Repository, Dataset ID 165
+https://archive.ics.uci.edu/dataset/165/concrete-compressive-strength
+라이선스: CC BY 4.0

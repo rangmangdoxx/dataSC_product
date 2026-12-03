@@ -1,0 +1,24 @@
+[처음 실행할 때 - macOS]
+
+1. ZIP 압축을 풉니다.
+2. VS Code를 실행하고 'concrete_strength_project' 폴더를 엽니다.
+3. 상단 메뉴 Terminal > New Terminal을 누릅니다.
+4. 아래 명령을 한 줄씩 입력합니다.
+
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+python model.py
+
+5. 모델 학습이 끝나면 다음을 입력합니다.
+python app.py
+
+6. 메뉴에서 1, 2, 3 중 원하는 기능을 선택합니다. 0은 종료입니다.
+
+[중요]
+- model.py를 먼저 실행해야 models/model.joblib 파일이 생성됩니다.
+- app.py는 그 다음에 실행해야 합니다.
+- 모델 성능 수치는 model.py 실행 후 reports/training_summary.json에서 확인합니다.
+- 과제 제출 전에 보고서 초안의 대괄호 부분을 실제 실행 결과로 채웁니다.
+- 실제 콘크리트 구조물의 설계·시공·안전 판단에 이 교육용 예측 결과를 사용하지 않습니다.

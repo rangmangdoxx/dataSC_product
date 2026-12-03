@@ -1,0 +1,7 @@
+.venv*/
+__pycache__/
+*.py[cod]
+.DS_Store
+data/Concrete_Data.csv
+data/Concrete_Data.xls
+data/*.zip
