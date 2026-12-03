@@ -1,7 +1,7 @@
 """Train and save a concrete compressive-strength regression model.
 
-Run from the project folder:
-    python model.py
+Run from the project root folder:
+    python assignment/concrete_strength_model.py
 
 The script downloads the public UCI dataset if it is not already present,
 compares several regressors, tunes a Random Forest, evaluates on a held-out
@@ -10,6 +10,7 @@ test set, and saves the selected model with joblib.
 from __future__ import annotations
 
 import json
+import sys
 import warnings
 from datetime import datetime
 from pathlib import Path
@@ -26,6 +27,13 @@ from sklearn.linear_model import LinearRegression
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 from sklearn.model_selection import KFold, RandomizedSearchCV, cross_val_score, train_test_split
 from sklearn.tree import DecisionTreeRegressor
+
+# This file lives in assignment/, while shared data/model/report folders live
+# at the project root. Add the project root so download_data.py can be imported
+# when this script is launched as `python assignment/concrete_strength_model.py`.
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
 
 from download_data import CSV_PATH, ROOT, XLS_PATH, download_dataset
 

@@ -1,1 +1,0 @@
-model.joblib은 python model.py를 실행한 후 생성됩니다.

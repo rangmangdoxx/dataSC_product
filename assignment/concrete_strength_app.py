@@ -1,7 +1,7 @@
 """CLI application that uses the saved concrete-strength model.
 
-Run after model.py has created models/model.joblib:
-    python app.py
+Run after the model script has created models/model.joblib:
+    python assignment/concrete_strength_app.py
 """
 from __future__ import annotations
 
@@ -10,8 +10,10 @@ from pathlib import Path
 import joblib
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parent
-MODEL_PATH = ROOT / "models" / "model.joblib"
+# The application is stored in assignment/, but the saved model is kept in
+# the shared models/ folder at the project root.
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+MODEL_PATH = PROJECT_ROOT / "models" / "model.joblib"
 
 FEATURES = [
     ("Cement", "시멘트", "kg/m³"),
@@ -28,7 +30,7 @@ FEATURES = [
 def load_bundle() -> dict:
     if not MODEL_PATH.exists():
         raise FileNotFoundError(
-            "저장된 모델 파일을 찾을 수 없습니다. 먼저 터미널에서 'python model.py'를 실행해 주세요."
+            "저장된 모델 파일을 찾을 수 없습니다. 먼저 프로젝트 루트에서 'python assignment/concrete_strength_model.py'를 실행해 주세요."
         )
     return joblib.load(MODEL_PATH)
 

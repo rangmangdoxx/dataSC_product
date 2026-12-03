@@ -13,12 +13,12 @@
   ],
   "target_name": "Concrete compressive strength",
   "selected_model": "Extra Trees",
-  "selected_cv_r2_mean": 0.9055471344887447,
+  "selected_cv_r2_mean": 0.9055471344887446,
   "test_metrics": {
     "test_r2": 0.8916763500288746,
     "test_mae_mpa": 3.3975356953695957,
     "test_rmse_mpa": 5.2832713342068836,
-    "cv_r2_mean": 0.9055471344887447,
+    "cv_r2_mean": 0.9055471344887446,
     "target_r2": 0.8,
     "target_reached": true
   },
@@ -29,6 +29,6 @@
     "max_features": 0.7,
     "max_depth": 12
   },
-  "trained_at": "2026-12-03T21:20:08",
+  "trained_at": "2026-12-03T22:25:11",
   "note": "R2 is used as the regression performance metric; it is not classification accuracy."
 }

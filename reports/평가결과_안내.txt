@@ -1,2 +1,0 @@
-model.py를 실행하면 model_comparison.csv와 training_summary.json이 이 폴더에 생성됩니다.
-실제 실행 결과를 확인한 뒤 보고서에 입력하세요.
